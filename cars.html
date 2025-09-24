@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر القهوه -</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>متجر القهوه</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="cars.html" class="active">القهوه</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="register.html">إنشاء حساب</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+                <div class="line4"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cars-filter">
+            <h2>تصفية القهوه</h2>
+            <div class="filter-options">
+                <select id="brand">
+                    <option value="">جميع الماركات</option>
+                    <option value="الإسبريسو">الإسبريسو</option>
+                    <option value="الماكياتو">الماكياتو</option>
+                    <option value="الكابتشينو">الكابتشينو</option>
+                      <option value="الكولد برو">الكولد برو</option>
+                </select>
+                <select id="price">
+                    <option value="">جميع الفئات السعرية</option>
+                    <option value="low">أقل من 2000</option>
+                    <option value="medium">100,000 - 200,000</option>
+                    <option value="high">أكثر من 3000</option>
+                </select>
+                <select id="type">
+                    <option value=""> جميع الأنواع القهوه</option>
+                    <option value="الإسبريسو">الإسبريسو</option>
+                    <option value="الماكياتو">الماكياتو</option>
+                    <option value="الكابتشينو">الكابتشينو</option>
+                    <option value="الكولد برو">الكولد برو</option>
+                </select>
+                <button class="btn" onclick="filterCars()">تصفية</button>
+            </div>
+        </section>
+
+        <section class="cars-list">
+            <h2>جميع القهوه</h2>
+            <div class="cars-container">
+                <!-- سيتم إضافة القهوه ديناميكيًا باستخدام JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;اعداد الطالب / محمد حزام محمدالبرطي </p>
+    </footer>
+
+    <script src="js/js_script.js"></script>
+</body>
+</html>

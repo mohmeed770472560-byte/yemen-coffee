@@ -1,0 +1,1 @@
+ <input type="email" placeholder="altleahmed777997040@gmail.com" required>
